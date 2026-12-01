@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# firmware dumps and extracted data (device identifiers, hashes, secrets)
+*.BIN
+dump_out/
